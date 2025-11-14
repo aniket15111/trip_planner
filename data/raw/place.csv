@@ -1,0 +1,5 @@
+id,name,country,state,avg_cost,rating,tags,best_months,latitude,longitude
+1,Goa,India,Goa,12000,4.5,"beach,nightlife,water sports","Oct,Nov,Dec,Jan,Feb",15.2993,74.1240
+2,Manali,India,Himachal Pradesh,8000,4.4,"mountains,trekking,nature","Apr,May,Jun,Sep",32.2432,77.1892
+3,Udaipur,India,Rajasthan,9000,4.6,"culture,lakes,heritage","Nov,Dec,Jan,Feb",24.5854,73.7125
+4,Kerala Backwaters,India,Kerala,15000,4.7,"nature,relaxation,houseboats","Aug,Sep,Oct,Nov",9.4981,76.3388
